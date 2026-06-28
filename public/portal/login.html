@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FlowReserve Portal Login</title>
+  <link rel="stylesheet" href="./portal.css">
+</head>
+<body>
+
+<div class="login-container">
+
+  <div class="login-card">
+    <h1>FlowReserve</h1>
+    <p class="subtitle">Business Portal</p>
+
+    <input type="email" id="email" placeholder="Business Email" />
+    <input type="password" id="password" placeholder="Password" />
+
+    <button onclick="login()">Login</button>
+
+    <p class="demo-text">
+      Demo Access:<br>
+      demo@flowreserve.ai<br>
+      password123
+    </p>
+  </div>
+
+</div>
+
+<script>
+  function login() {
+    const email = document.getElementById("email").value;
+    const password = document.getElementById("password").value;
+
+    if (
+      email === "demo@flowreserve.ai" &&
+      password === "password123"
+    ) {
+      window.location.href = "dashboard.html";
+    } else {
+      alert("Invalid login details");
+    }
+  }
+</script>
+
+</body>
+</html>
